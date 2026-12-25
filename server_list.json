@@ -1,8 +1,11 @@
-//[
-//  {
-//    "server_url": "https://example.com",
-//    "server_name": "Example Server",
-//    "reasons": "Rule violation",
-//   "ban": true
-//  }
-//]
+[
+  {
+    "server_url": "https://example.com",
+    "server_name": "Example Server",
+    "reasons": [
+      "scam / rat / hacking / dox",
+      "child abuse / child pornography / sexual abuse"
+    ],
+    "ban": true
+  }
+]
