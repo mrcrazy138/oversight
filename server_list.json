@@ -1,11 +1,9 @@
-[
-  {
-    "server_url": "https://example.com",
-    "server_name": "Example Server",
-    "reasons": [
-      "scam / rat / hacking / dox",
-      "child abuse / child pornography / sexual abuse"
-    ],
-    "ban": true
-  }
-]
+//"server_url","server_name","reasons(from the rulebook)","ban(true/false)"
+//[
+//  {
+//    "server_url": "https://example.com",
+//    "server_name": "Example Server",
+//    "reasons": "Rule violation",
+//   "ban": true
+//  }
+//]
